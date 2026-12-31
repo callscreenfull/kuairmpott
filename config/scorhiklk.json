@@ -1,1 +1,17 @@
-
+{
+  "code": "100",
+  "data": {
+    "h5Url": "https://p22.corafun777.pro/",
+    "countryPrefix": "cl",
+    "adjustInitKey": "qa83jtzgb8jk",
+    "adjustEnvironment": "production",
+    "openChrome": false,
+    "eventTokens": {
+      "cl_register": "odgmuc",
+      "cl_p_c": "",
+      "cl_firstrecharge": "no6fr9",
+      "cl_contact_serve": "",
+      "cl_click_pay": ""
+    }
+  }
+}
